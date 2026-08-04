@@ -482,6 +482,12 @@ svg {
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: rgba(3, 10, 15, 0.78);
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+}
+
+.docs-article pre code {
+  padding: 0;
 }
 
 .docs-article blockquote {

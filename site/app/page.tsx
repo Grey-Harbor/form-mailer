@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
+import { SiteFooter } from '@/components/site-footer';
 import { buildPageMetadata, siteDescription, siteName, siteUrl, socialCard } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
@@ -8,9 +9,6 @@ export const metadata: Metadata = buildPageMetadata({
   description: siteDescription,
   canonicalPath: '/',
 });
-
-const packageBadgeHref = 'https://badge.fury.io/js/@greyharbor%2Fform-mailer';
-const packageBadgeSrc = 'https://badge.fury.io/js/@greyharbor%2Fform-mailer.svg';
 
 const cards = [
   {
@@ -173,28 +171,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <footer className="site-footer">
-          <a
-            className="package-badge package-badge-footer"
-            href={packageBadgeHref}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="npm package version"
-          >
-            <img src={packageBadgeSrc} alt="" />
-          </a>
-          <div className="footer-links" aria-label="Related links">
-            <a href="https://github.com/Grey-Harbor/form-mailer" target="_blank" rel="noreferrer">
-              GitHub repository
-            </a>
-            <a href="https://www.greyharborsoftware.com" target="_blank" rel="noreferrer">
-              Grey Harbor Software
-            </a>
-          </div>
-          <p>
-            &copy; {new Date().getFullYear()} Grey Harbor Software. All rights reserved.
-          </p>
-        </footer>
+        <SiteFooter />
       </main>
     </>
   );
